@@ -1,5 +1,7 @@
 # Rigmanager Assist
 
+[English](README.en.md) | 日本語
+
 KEMPER Profiler のギター音作りを自動で支援する Windows 用アプリケーションです。基準となる音（リファレンス）と、DI をリアンプして戻ってきた音を聴き比べながら、Rig Manager を自動操作してアンプ／キャビネット／エフェクトのパラメーターを調整し、基準音に近づけていきます。
 
 操作は Rig Manager の画面操作（マウス自動操作と画面読み取り）だけで行います。MIDI は使いません。
@@ -31,7 +33,7 @@ KEMPER Profiler のギター音作りを自動で支援する Windows 用アプ�
 
 [**Releases ページ**](https://github.com/freemanmusic/rigmanager-assist/releases) から最新版をダウンロードしてください。
 
-- **Rigmanager Assist v1.0.0 Setup.exe** — インストーラー。必要なものがすべて入っています。この1つで導入が完了します
+- **Rigmanager Assist v1.1.1 Setup.exe** — インストーラー。必要なものがすべて入っています。この1つで導入が完了します
 - **auto-rig-user-manual.pdf** — 取扱説明書（PDF）
 
 ## 動作環境
@@ -48,7 +50,7 @@ Python はインストーラーに同梱されているため、事前のイン�
 
 ## インストール
 
-1. `Rigmanager Assist v1.0.0 Setup.exe` をダブルクリックします
+1. `Rigmanager Assist v1.1.1 Setup.exe` をダブルクリックします
 2. 画面の指示に従って進めると、アプリ本体と必要なパッケージが自動で導入され、デスクトップとスタートメニューにショートカット「Rigmanager Assist」が作られます（管理者権限は不要です）
 3. 以後の起動はショートカットから行います
 
