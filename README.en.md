@@ -33,6 +33,7 @@ Download the latest version from the [**Releases page**](https://github.com/free
 
 - **Rigmanager Assist v1.1.1 Setup.exe** — the installer. Everything needed is included; this one file completes the setup
 - **auto-rig-user-manual.pdf** — user manual (PDF, Japanese)
+- **auto-rig-user-manual-en.pdf** — user manual (PDF, English)
 
 ## Requirements
 
@@ -52,7 +53,7 @@ Recommended display environment: 1920×1080 resolution, Windows scaling 100%, Ri
 2. Follow the on-screen instructions. The application and required packages are installed automatically, and a "Rigmanager Assist" shortcut is created on the desktop and in the Start menu (no administrator rights required)
 3. Launch from the shortcut from then on
 
-For detailed usage, see the user manual (PDF) attached to the Releases page. Note that the manual is currently in Japanese; the application itself can be switched to English.
+For detailed usage, see the user manual (PDF) attached to the Releases page.
 
 ## Notes
 
