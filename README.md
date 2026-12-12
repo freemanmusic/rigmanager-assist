@@ -34,7 +34,8 @@ KEMPER Profiler のギター音作りを自動で支援する Windows 用アプ�
 [**Releases ページ**](https://github.com/freemanmusic/rigmanager-assist/releases) から最新版をダウンロードしてください。
 
 - **Rigmanager Assist v1.1.1 Setup.exe** — インストーラー。必要なものがすべて入っています。この1つで導入が完了します
-- **auto-rig-user-manual.pdf** — 取扱説明書（PDF）
+- **auto-rig-user-manual.pdf** — 取扱説明書（PDF・日本語）
+- **auto-rig-user-manual-en.pdf** — 取扱説明書（PDF・英語）
 
 ## 動作環境
 
