@@ -31,7 +31,7 @@ The core of this software is narrowing down "which amp and cabinet combination i
 
 Download the latest version from the [**Releases page**](https://github.com/freemanmusic/rigmanager-assist/releases).
 
-- **Rigmanager Assist v1.1.1 Setup.exe** — the installer. Everything needed is included; this one file completes the setup
+- **Rigmanager.Assist.v1.1.17.Setup.exe** — the installer. Everything needed is included; this one file completes the setup
 - **auto-rig-user-manual.pdf** — user manual (PDF, Japanese)
 - **auto-rig-user-manual-en.pdf** — user manual (PDF, English)
 
@@ -39,8 +39,8 @@ Download the latest version from the [**Releases page**](https://github.com/free
 
 - Windows 11
 - A DAW (for reference playback and reamp recording)
-- Rig Manager 4.3.13
-- KEMPER Profiler (Rack / Head / Stage)
+- Rig Manager 4.3.19
+- KEMPER Profiler (Rack / Head / Stage, PROFILER OS 14.2.4)
 - An audio interface
 
 Python is bundled with the installer, so no prior installation is needed (it is installed automatically if missing). Installation works offline.
@@ -49,7 +49,7 @@ Recommended display environment: 1920×1080 resolution, Windows scaling 100%, Ri
 
 ## Installation
 
-1. Double-click `Rigmanager Assist v1.1.1 Setup.exe`
+1. Double-click `Rigmanager.Assist.v1.1.17.Setup.exe`
 2. Follow the on-screen instructions. The application and required packages are installed automatically, and a "Rigmanager Assist" shortcut is created on the desktop and in the Start menu (no administrator rights required)
 3. Launch from the shortcut from then on
 
@@ -64,7 +64,7 @@ For detailed usage, see the user manual (PDF) attached to the Releases page.
 ## Support
 
 This software is released free of charge, with no warranty and no support.
-Please check the requirements (Windows 11 / Rig Manager 4.3.13 / KEMPER Profiler, etc.) and use it at your own risk.
+Please check the requirements (Windows 11 / Rig Manager 4.3.19 / PROFILER OS 14.2.4 / KEMPER Profiler, etc.) and use it at your own risk.
 It may stop working due to Rig Manager updates or similar changes.
 
 ---
