@@ -29,9 +29,9 @@ The core of this software is narrowing down "which amp and cabinet combination i
 
 ## Download
 
-Download the latest version from the [**Releases page**](https://github.com/freemanmusic/rigmanager-assist/releases/tag/v1.1.26).
+Download the latest version from the [**Releases page**](https://github.com/freemanmusic/rigmanager-assist/releases/tag/v1.1.29).
 
-- **Rigmanager.Assist.v1.1.26.Setup.exe** — the installer. Everything needed is included; this one file completes the setup
+- **Rigmanager.Assist.v1.1.29.Setup.exe** — the installer. Everything needed is included; this one file completes the setup
 - **auto-rig-user-manual.pdf** — user manual (PDF, Japanese)
 - **auto-rig-user-manual-en.pdf** — user manual (PDF, English)
 
@@ -49,7 +49,7 @@ Recommended display environment: 1920×1080 resolution, Windows scaling 100%, Ri
 
 ## Installation
 
-1. Double-click `Rigmanager.Assist.v1.1.26.Setup.exe`
+1. Double-click `Rigmanager.Assist.v1.1.29.Setup.exe`
 2. Follow the on-screen instructions. The application and required packages are installed automatically, and a "Rigmanager Assist" shortcut is created on the desktop and in the Start menu (no administrator rights required)
 3. Launch from the shortcut from then on
 
