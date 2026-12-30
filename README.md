@@ -31,9 +31,9 @@ KEMPER Profiler のギター音作りを自動で支援する Windows 用アプ�
 
 ## ダウンロード
 
-[**Releases ページ**](https://github.com/freemanmusic/rigmanager-assist/releases/tag/V1.1.21) から最新版をダウンロードしてください。
+[**Releases ページ**](https://github.com/freemanmusic/rigmanager-assist/releases/tag/v1.1.26) から最新版をダウンロードしてください。
 
-- **Rigmanager.Assist.v1.1.21.Setup.exe** — インストーラー。必要なものがすべて入っています。この1つで導入が完了します
+- **Rigmanager.Assist.v1.1.26.Setup.exe** — インストーラー。必要なものがすべて入っています。この1つで導入が完了します
 - **auto-rig-user-manual.pdf** — 取扱説明書（PDF・日本語）
 - **auto-rig-user-manual-en.pdf** — 取扱説明書（PDF・英語）
 
@@ -41,7 +41,7 @@ KEMPER Profiler のギター音作りを自動で支援する Windows 用アプ�
 
 - Windows 11
 - DAW（基準音の再生とリアンプ録音に使用）
-- Rig Manager 4.3.19
+- Rig Manager 4.3.20（開発者の1環境で動作確認済み）
 - KEMPER Profiler（Rack / Head / Stage、PROFILER OS 14.2.4）
 - オーディオインターフェース
 
@@ -51,7 +51,7 @@ Python はインストーラーに同梱されているため、事前のイン�
 
 ## インストール
 
-1. `Rigmanager.Assist.v1.1.21.Setup.exe` をダブルクリックします
+1. `Rigmanager.Assist.v1.1.26.Setup.exe` をダブルクリックします
 2. 画面の指示に従って進めると、アプリ本体と必要なパッケージが自動で導入され、デスクトップとスタートメニューにショートカット「Rigmanager Assist」が作られます（管理者権限は不要です）
 3. 以後の起動はショートカットから行います
 
@@ -66,7 +66,7 @@ Python はインストーラーに同梱されているため、事前のイン�
 ## サポートについて
 
 本ソフトウェアは無償で公開しています。無保証・ノンサポートです。
-動作環境（Windows 11 / Rig Manager 4.3.19 / PROFILER OS 14.2.4 / KEMPER Profiler 等）をご確認の上、自己責任でご利用ください。
+動作環境（Windows 11 / Rig Manager 4.3.20（開発者の1環境で動作確認済み） / PROFILER OS 14.2.4 / KEMPER Profiler 等）をご確認の上、自己責任でご利用ください。
 Rig Manager のアップデート等により動作しなくなる場合があります。
 
 ---
