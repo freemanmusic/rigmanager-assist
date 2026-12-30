@@ -39,7 +39,7 @@ Download the latest version from the [**Releases page**](https://github.com/free
 
 - Windows 11
 - A DAW (for reference playback and reamp recording)
-- Rig Manager 4.3.20 (verified in one developer environment)
+- Rig Manager 4.3.20 / 4.3.21 (verified in one developer environment. With 4.3.21, Rig+Cab Base Judge also completed without coordinate misalignment, with 0 OCR failures, 0 name-check failures, and normal drag adjustment; PROFILER OS 14.2.4. This is not a guarantee for all environments, and re-registering coordinates may be necessary depending on your environment)
 - KEMPER Profiler (Rack / Head / Stage, PROFILER OS 14.2.4)
 - An audio interface
 
@@ -64,7 +64,7 @@ For detailed usage, see the user manual (PDF) attached to the Releases page.
 ## Support
 
 This software is released free of charge, with no warranty and no support.
-Please check the requirements (Windows 11 / Rig Manager 4.3.20 (verified in one developer environment) / PROFILER OS 14.2.4 / KEMPER Profiler, etc.) and use it at your own risk.
+Please check the requirements (Windows 11 / Rig Manager 4.3.20 / 4.3.21 (verified in one developer environment) / PROFILER OS 14.2.4 / KEMPER Profiler, etc.) and use it at your own risk.
 It may stop working due to Rig Manager updates or similar changes.
 
 ---
